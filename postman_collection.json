@@ -1,0 +1,39 @@
+{
+  "info": {
+    "name": "SmartTracker API Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get Activities",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/activities"
+      }
+    },
+    {
+      "name": "Create Activity",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/activities",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"latitude\": 33.0, \"longitude\": 73.0, \"timestamp\": \"2025-12-01T12:00:00Z\", \"image_url\": \"uploads/img.jpg\"}"
+        }
+      }
+    },
+    {
+      "name": "Delete Activity",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/activities/:id"
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://YOUR_API_BASE_URL"
+    }
+  ]
+}

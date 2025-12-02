@@ -1,0 +1,9 @@
+SmartTracker - 1-page Quick Guide
+
+1. Install and open the app.
+2. Grant Location and Camera permissions when prompted.
+3. Home screen displays map and your current location.
+4. Tap 'Capture Activity' to take a photo and log your current location.
+5. Activity is uploaded to the server (if network available) and stored offline.
+6. Visit 'Activity History' to view, search, or delete activities.
+7. Last 5 activities are available offline in the History screen.
